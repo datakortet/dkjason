@@ -1,4 +1,4 @@
-numpy==2.5.2
+numpy==2.5.5
 six==1.17.0
 pytest-django==4.14.0
 -e ../../core/ttcal
